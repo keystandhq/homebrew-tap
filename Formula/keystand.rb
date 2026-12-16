@@ -1,28 +1,28 @@
 class Keystand < Formula
   desc "Get API keys from your logged-in browser in one command"
   homepage "https://keystand.dev"
-  version "1.0.7"
+  version "1.0.8"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.7/keystand-1.0.7-darwin-arm64.tar.gz"
-      sha256 "ec754cef372ab12da5171af5e2ad2d2fd0f4b1c9d37a4b44fa2ac976cabc9327"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.8/keystand-1.0.8-darwin-arm64.tar.gz"
+      sha256 "422e2b3017e2cc15136d31a5e2708dd167a8412e356b5b910c7beca8617cec0e"
     end
     on_intel do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.7/keystand-1.0.7-darwin-x64.tar.gz"
-      sha256 "a954fe367f9fc289b6736cfd7e3b3d663b1249fb72ba33f44aae811c9977c5a2"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.8/keystand-1.0.8-darwin-x64.tar.gz"
+      sha256 "48d3b69b05696e73fddd533ef6e22abf2152e6861bed51248ebc45c3f2fab7b7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.7/keystand-1.0.7-linux-arm64.tar.gz"
-      sha256 "92cdcaee90dfa49d5596b20451773904515c97c9c37db94bbe1b1c71e6c4326e"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.8/keystand-1.0.8-linux-arm64.tar.gz"
+      sha256 "8931ba5ed95e76b900c777b29c187e8a7ed56fe956bff4c9c988e2ac3f24d27f"
     end
     on_intel do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.7/keystand-1.0.7-linux-x64.tar.gz"
-      sha256 "818dab5abe343017058deef2def59736ec07a0ec30133f9e2219a2be5b01331d"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.8/keystand-1.0.8-linux-x64.tar.gz"
+      sha256 "d108262d4b78fb56086af7ae605591645f94b8105b7f510fcc9015a96d685035"
     end
   end
 
@@ -41,9 +41,11 @@ class Keystand < Formula
         2. keystand setup
         3. keystand pair playwright   (click Copy on the page that opens)
         4. keystand get groq   (type yes when it asks)
-      Or, with the Keystand extension (coming soon to the Chrome Web Store):
+      The Keystand extension is coming soon to the Chrome Web Store.
     EOS
-    "#{playwright if OS.mac?}" + <<~EOS
+    return playwright if OS.mac?
+
+    <<~EOS
       Start it (now and at every login): keystand start
       Next:
         1. Add the extension to Chrome: open chrome://extensions, turn on Developer mode (top right),
