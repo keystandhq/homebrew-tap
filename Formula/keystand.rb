@@ -1,28 +1,28 @@
 class Keystand < Formula
   desc "Get API keys from your logged-in browser in one command"
   homepage "https://keystand.dev"
-  version "1.0.39"
+  version "1.0.40"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.39/keystand-1.0.39-darwin-arm64.tar.gz"
-      sha256 "a59371165308cf8fa1586e1352f9b132292e6fee11767765077cfb6782ed0dbf"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.40/keystand-1.0.40-darwin-arm64.tar.gz"
+      sha256 "d22983d54d4c5e39939e9481240b450bc5c8590720082a9a0abe92901d887168"
     end
     on_intel do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.39/keystand-1.0.39-darwin-x64.tar.gz"
-      sha256 "825dda7ae4bdef7088e1d49c1a3d91b797e1a203cbaf80a90e7162fadfe09242"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.40/keystand-1.0.40-darwin-x64.tar.gz"
+      sha256 "9205fa3270a6ddb2af468e7fc43dc599d98e36cb599224061dda2ccc173e57f8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.39/keystand-1.0.39-linux-arm64.tar.gz"
-      sha256 "c2e7bce025b0535c81b48265e75bb4632204f150138e55648515552aeb816581"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.40/keystand-1.0.40-linux-arm64.tar.gz"
+      sha256 "308bfb1249d15a3581f1ddf29a2eba48b0da54996f1e15f2f425d21ac9d99d15"
     end
     on_intel do
-      url "https://github.com/keystandhq/keystand/releases/download/v1.0.39/keystand-1.0.39-linux-x64.tar.gz"
-      sha256 "4d92d04390c7903c48dc1259370969b06190bae51d1afed146270342c7da512d"
+      url "https://github.com/keystandhq/keystand/releases/download/v1.0.40/keystand-1.0.40-linux-x64.tar.gz"
+      sha256 "4891a4ed1bf6a55737c5b3ba8aff5ae2fef4c171e99dcafbe3cd8f504783d124"
     end
   end
 
